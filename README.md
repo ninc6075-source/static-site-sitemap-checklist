@@ -1,0 +1,19 @@
+# Static Site Sitemap Checklist
+
+Use this checklist before submitting a static website sitemap. It also works as a release check after adding or retiring pages.
+
+## Checklist
+
+- [ ] Build the sitemap from the published site tree. If your project includes `build_sitemap.py`, run `py -3 build_sitemap.py` on Windows from the project root.
+- [ ] Resolve every entry to an absolute HTTPS URL on the production hostname.
+- [ ] Compare each listed URL with the canonical URL declared on the page.
+- [ ] Exclude redirects, missing pages, and URLs you deliberately keep out of search.
+- [ ] Open the deployed `sitemap.xml` and spot-check one homepage and one newly published page.
+
+## Example
+
+If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is the preferred canonical URL.
+
+## Further reading
+
+[Static site sitemap setup guide](https://ggpanalocasino.org/)

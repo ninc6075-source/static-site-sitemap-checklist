@@ -16,4 +16,4 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 
 ## Further reading
 
-[Static site sitemap setup guide](https://ggpanalocasino.org/)
+[Static site sitemap setup guide](https://www.iamwawa.cn/))

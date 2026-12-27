@@ -24,4 +24,7 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 - [Documentation Version Alias Review](docs/documentation-version-alias-review.md)
 - [HTTP Response Regression Check](docs/http-response-regression-check.md)
 - [Query Parameter Route Review](docs/query-parameter-route-review.md)
+- [Asset Cache Release Sampling](docs/asset-cache-release-sampling.md)
+- [Risk Disclosure Page Release Audit](docs/risk-disclosure-page-release-audit.md)
+- [Static Build Output Inventory](docs/static-build-output-inventory.md)
 <!-- github-publisher:index:end -->

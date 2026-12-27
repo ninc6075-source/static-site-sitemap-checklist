@@ -17,3 +17,11 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 ## Further reading
 
 [Static site sitemap setup guide]((http://ggpanalocasino.org/)))
+
+<!-- github-publisher:index:start -->
+## Documentation
+
+- [Documentation Version Alias Review](docs/documentation-version-alias-review.md)
+- [HTTP Response Regression Check](docs/http-response-regression-check.md)
+- [Query Parameter Route Review](docs/query-parameter-route-review.md)
+<!-- github-publisher:index:end -->

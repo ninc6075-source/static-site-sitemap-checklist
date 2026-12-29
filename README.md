@@ -30,4 +30,7 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 - [Alternate Host Publication Check](docs/alternate-host-publication-check.md)
 - [Public Download Index Maintenance](docs/public-download-index-maintenance.md)
 - [Sitemap Resource Retirement Log](docs/sitemap-resource-retirement-log.md)
+- [Sitemap Error Triage Worksheet](docs/sitemap-error-triage-worksheet.md)
+- [Sitemap Publication Drift Review](docs/sitemap-publication-drift-review.md)
+- [Sitemap XML Escaping Test](docs/sitemap-xml-escaping-test.md)
 <!-- github-publisher:index:end -->

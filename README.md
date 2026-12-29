@@ -27,4 +27,7 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 - [Asset Cache Release Sampling](docs/asset-cache-release-sampling.md)
 - [Risk Disclosure Page Release Audit](docs/risk-disclosure-page-release-audit.md)
 - [Static Build Output Inventory](docs/static-build-output-inventory.md)
+- [Alternate Host Publication Check](docs/alternate-host-publication-check.md)
+- [Public Download Index Maintenance](docs/public-download-index-maintenance.md)
+- [Sitemap Resource Retirement Log](docs/sitemap-resource-retirement-log.md)
 <!-- github-publisher:index:end -->

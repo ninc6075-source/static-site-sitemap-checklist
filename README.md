@@ -36,4 +36,7 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 - [Page Inventory Diff Before Sitemap Generation](docs/page-inventory-diff-before-sitemap-generation.md)
 - [Sitemap Duplicate Entry Review](docs/sitemap-duplicate-entry-review.md)
 - [Sitemap Partition Planning Guide](docs/sitemap-partition-planning-guide.md)
+- [Sitemap Coverage for Retired Pages](docs/sitemap-coverage-for-retired-pages.md)
+- [Sitemap Host Consolidation Review](docs/sitemap-host-consolidation-review.md)
+- [Sitemap XML Escaping Review](docs/sitemap-xml-escaping-review.md)
 <!-- github-publisher:index:end -->

@@ -39,4 +39,7 @@ If `/guide/index.html` redirects to `/guide/`, list only `/guide/` when that is 
 - [Sitemap Coverage for Retired Pages](docs/sitemap-coverage-for-retired-pages.md)
 - [Sitemap Host Consolidation Review](docs/sitemap-host-consolidation-review.md)
 - [Sitemap XML Escaping Review](docs/sitemap-xml-escaping-review.md)
+- [Compressed Sitemap Delivery Review](docs/compressed-sitemap-delivery-review.md)
+- [Sitemap Image URL Parity Review](docs/sitemap-image-url-parity-review.md)
+- [Sitemap Index Child Response Review](docs/sitemap-index-child-response-review.md)
 <!-- github-publisher:index:end -->
